@@ -1,6 +1,6 @@
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { PokemonDetail, getPokemonDetail } from "@/utils/apis/pokemon";
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { typeColors } from "@/utils/typeColor";
 
 import {
