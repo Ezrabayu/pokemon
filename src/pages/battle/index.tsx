@@ -57,9 +57,6 @@ const Battle = () => {
     }
   };
 
-  const handleNickname = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setNickname(e.target.value);
-  };
 
   const onSubmitPokemon = () => {
     const pokemons = getPokemonsFromLocalStorage();
